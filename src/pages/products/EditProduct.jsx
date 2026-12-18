@@ -291,7 +291,7 @@ export default function EditProduct() {
                                                 name="sku"
                                                 value={formData.sku}
                                                 onChange={handleChange}
-                                                placeholder="e.g. laptop-1234"
+                                                placeholder="e.g. RoyalAFarma-1234"
                                                 className={`border-gray-300 ${errors.sku ? 'border-red-500' : ''}`}
                                             />
                                             {errors.sku && <p className="text-sm text-red-500 mt-1">{errors.sku}</p>}
@@ -358,7 +358,7 @@ export default function EditProduct() {
                                                         <Input
                                                             value={section.title}
                                                             onChange={(e) => handleSectionChange(index, 'title', e.target.value)}
-                                                            placeholder="e.g. Material & Fit"
+                                                            placeholder="e.g. Pain Relief, Cold & Flu, Vitamins & Supplements..."
                                                             className="border-gray-300 bg-white"
                                                         />
                                                     </div>

@@ -170,7 +170,7 @@ export default function CreateCategory() {
                                                 name="name"
                                                 value={formData.name}
                                                 onChange={handleChange}
-                                                placeholder="e.g., Gaming Laptops, Ultrabooks, Accessories"
+                                                placeholder="e.g. Prescription & Therapeutic Medicines, OTC & First Aid, Vitamins & Supplements, etc"
                                                 className={`border-gray-300 ${errors.name ? 'border-red-500' : ''}`}
                                             />
                                             {errors.name && <p className="text-sm text-red-500 mt-1">{errors.name}</p>}

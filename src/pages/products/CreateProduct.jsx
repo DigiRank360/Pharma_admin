@@ -227,7 +227,7 @@ export default function CreateProduct() {
                                                 name="sku"
                                                 value={formData.sku}
                                                 onChange={handleChange}
-                                                placeholder="e.g. laptop-1234"
+                                                placeholder="e.g. RoyalAFarma-1234"
                                                 className={`border-gray-300 ${errors.sku ? 'border-red-500' : ''}`}
                                             />
                                             {errors.sku && <p className="text-sm text-red-500 mt-1">{errors.sku}</p>}
@@ -242,7 +242,7 @@ export default function CreateProduct() {
                                                 name="name"
                                                 value={formData.name}
                                                 onChange={handleChange}
-                                                placeholder="e.g., Dell XPS 13, MacBook Pro 14"
+                                                placeholder="e.g., Paracetamol, Sinarest, Oral rehydration salts (ORS), etc."
                                                 className={`border-gray-300 ${errors.name ? 'border-red-500' : ''}`}
                                             />
                                             {errors.name && <p className="text-sm text-red-500 mt-1">{errors.name}</p>}
